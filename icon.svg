@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#2f8f5b"/>
-  <text x="256" y="300" font-size="220" text-anchor="middle">🌰</text>
-  <text x="256" y="420" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="sans-serif">ABC</text>
+  <rect width="512" height="512" fill="#2f8f5b"/>
+  <rect x="42" y="42" width="428" height="428" rx="64" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <text x="256" y="190" font-size="118" font-weight="bold" fill="#ffe08a" text-anchor="middle" font-family="sans-serif">中1</text>
+  <text x="256" y="355" font-size="104" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="sans-serif">英語道場</text>
 </svg>
