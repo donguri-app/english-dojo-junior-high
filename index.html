@@ -72,12 +72,19 @@
   .lesson-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.58))}
   .lesson-hero-text{position:relative;z-index:1;padding:20px 24px}.lesson-hero-text h2{margin:6px 0 2px;font-size:27px;text-shadow:0 2px 8px rgba(0,0,0,.5)}.lesson-hero-text p{margin:0;font-weight:700;text-shadow:0 1px 5px rgba(0,0,0,.55)}
   @media(max-width:480px){.lesson-hero{min-height:150px}.lesson-hero-text{padding:17px 20px}.lesson-hero-text h2{font-size:24px}}
+
+  body{background:linear-gradient(180deg,#dff3e7,#f4f7f2)!important}
+  .hero,.lesson-hero{background:radial-gradient(circle at 50% 115%,transparent 0 92px,rgba(255,255,255,.55) 93px 96px,transparent 97px),linear-gradient(90deg,rgba(255,255,255,.16) 50%,transparent 50%),linear-gradient(180deg,#159947,#08783a)!important;background-size:100% 100%,92px 100%,100% 100%!important}
+  .node{background:radial-gradient(circle at 50% 38%,#fff 0 24%,#dff3e7 25% 38%,#159947 39%)!important;border:4px solid #fff}
+  .node.done{background:radial-gradient(circle at 50% 38%,#fff7cc 0 24%,#ffd84d 25% 42%,#f2a541 43%)!important}
+  .node::before{display:none}.node .icon{font-size:34px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}.node .unum{color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.55)}
+  .player-box{margin:26px 0 8px;padding:18px;border-radius:22px;background:linear-gradient(145deg,#062d1d,#0b5a35);color:#fff;box-shadow:0 14px 30px rgba(0,60,35,.25)} .player-box h2{text-align:center;margin:4px 0}.player-box .hint{color:#d8f3e3}.player-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}.player-card{background:#fff;color:#123;border-radius:17px;overflow:hidden;text-align:left;box-shadow:0 8px 18px rgba(0,0,0,.2)}.player-card img{width:100%;height:170px;object-fit:cover;object-position:center 22%;display:block}.player-card .pc-body{padding:10px 12px}.player-card .rare{display:inline-block;background:#ffd84d;color:#5b4300;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}.player-card h3{margin:6px 0 2px;font-size:17px}.player-card p{margin:4px 0;font-size:13px;line-height:1.5}.player-card.locked-card{background:rgba(255,255,255,.13);color:#d8f3e3;border:2px dashed rgba(255,255,255,.45);min-height:255px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.locked-ball{font-size:58px;filter:grayscale(1);opacity:.55}.goal-video{width:100%;border-radius:20px;display:block;background:#000;box-shadow:0 14px 30px rgba(0,0,0,.28);margin:8px 0 14px}.new-player{max-width:390px;margin:16px auto;text-align:left}.player-credits{font-size:11px;color:#cdeeda;line-height:1.6;margin-top:12px}
 </style>
 </head>
 <body>
 <main>
   <header>
-    <div><h1>🌰 中1英語・定期テスト道場</h1><div class="sub">NEW HORIZON 1 対応・1地点＝1 Unit</div></div>
+    <div><h1>⚽ 中1英語道場</h1><div class="sub">NEW HORIZON 1 対応・選手図鑑を集めよう</div></div>
     <div class="xp">XP <span id="xp">0</span></div>
   </header>
   <div class="bar" id="bar-wrap" style="display:none"><i id="progress"></i></div>
@@ -86,61 +93,61 @@
 </main>
 <script>
 const UNITS=[
- {n:1,icon:'👋',title:'Hello, Everyone!',theme:'be動詞・一般動詞',qs:[
+ {n:1,icon:'⚽',title:'Hello, Everyone!',theme:'be動詞・一般動詞',qs:[
   {type:'choice',q:'I ___ a junior high school student.',choices:['am','is','are','be'],answer:'am',why:'主語が I のときの be動詞は am です。'},
   {type:'order',q:'「あなたはテニスが好きですか」を英語にしよう。',words:['Do','you','like','tennis','?'],answer:'Do you like tennis ?',why:'一般動詞の疑問文は Do + 主語 + 動詞の原形 です。'},
   {type:'choice',q:'___ you from Canada? — Yes, I am.',choices:['Do','Are','Is','Does'],answer:'Are',why:'from Canada の前は be動詞。主語 you には Are です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'I like soccer very much.',choices:['私はサッカーが大好きです。','私はサッカーをすることができます。','私は昨日サッカーをしました。','私はサッカーが好きではありません。'],answer:'私はサッカーが大好きです。',why:'like 〜 very much で「〜が大好き」です。'},
   {type:'spell',q:'「音楽」を英語で書こう。',answer:'music',why:'music は u の音に注意。mu-sic と分けて覚えよう。'}]},
- {n:2,icon:'🧑‍🏫',title:'Our New Teacher',theme:'can・This is 〜',qs:[
+ {n:2,icon:'👟',title:'Our New Teacher',theme:'can・This is 〜',qs:[
   {type:'choice',q:'She ___ our English teacher.',choices:['am','is','are','do'],answer:'is',why:'主語が She のときの be動詞は is です。'},
   {type:'order',q:'「あなたは速く泳げますか」を英語にしよう。',words:['Can','you','swim','fast','?'],answer:'Can you swim fast ?',why:'can の疑問文は Can + 主語 + 動詞の原形 です。'},
   {type:'choice',q:'___ is my new bag.',choices:['This','These','They','Them'],answer:'This',why:'近くにある1つのものは This is 〜 です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'He can play the guitar.',choices:['彼はギターを弾くことができます。','彼はギターを弾いています。','彼はギターが好きです。','彼はギターを買いました。'],answer:'彼はギターを弾くことができます。',why:'can + 動詞の原形で「〜できる」です。楽器の前には the を付けます。'},
   {type:'spell',q:'「先生」を英語で書こう。',answer:'teacher',why:'teach（教える）+ er（人）で teacher です。'}]},
- {n:3,icon:'🏫',title:'Our School',theme:'疑問詞 What・Where など',qs:[
+ {n:3,icon:'🎽',title:'Our School',theme:'疑問詞 What・Where など',qs:[
   {type:'choice',q:'___ is that girl? — She is my sister.',choices:['What','Who','Where','When'],answer:'Who',why:'人を聞くので Who です。'},
   {type:'order',q:'「あなたは何時に起きますか」を英語にしよう。',words:['What','time','do','you','get','up','?'],answer:'What time do you get up ?',why:'What time のあとに do you ... と続けます。'},
   {type:'choice',q:'___ do you live? — I live in Kobe.',choices:['What','Where','When','Who'],answer:'Where',why:'住んでいる場所を聞くので Where です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'Where is the library?',choices:['図書館はどこですか。','図書館はいつ開きますか。','これは図書館ですか。','図書館で何をしますか。'],answer:'図書館はどこですか。',why:'Where is 〜? で「〜はどこですか」です。'},
   {type:'spell',q:'「水曜日」を英語で書こう。',answer:'Wednesday',why:'Wednesday は d が発音されないので、書き方をそのまま覚えよう。'}]},
- {n:4,icon:'🥝',title:'Friends in New Zealand',theme:'How many・命令文・複数形',qs:[
+ {n:4,icon:'🥅',title:'Friends in New Zealand',theme:'How many・命令文・複数形',qs:[
   {type:'choice',q:'How many ___ do you have?',choices:['book','books','a book','bookes'],answer:'books',why:'How many のあとは複数形 books です。'},
   {type:'order',q:'「今、何時ですか」を英語にしよう。',words:['What','time','is','it','now','?'],answer:'What time is it now ?',why:'時刻を聞くときは What time is it? です。'},
   {type:'choice',q:'___ run in the classroom.',choices:["Don't",'Not','No','Doesn\'t'],answer:"Don't",why:'「〜してはいけません」は Don\'t + 動詞の原形 です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'How many students are in your class?',choices:['あなたのクラスには何人の生徒がいますか。','あなたのクラスはどこですか。','あなたは生徒ですか。','クラスで何を勉強しますか。'],answer:'あなたのクラスには何人の生徒がいますか。',why:'How many + 複数形で「いくつ・何人」です。'},
   {type:'spell',q:'「箱」の複数形を英語で書こう。',answer:'boxes',why:'box のように s, x で終わる語は es を付けます。'}]},
- {n:5,icon:'🌺',title:'My Brother in Hawaii',theme:'三人称単数現在形',qs:[
+ {n:5,icon:'🧤',title:'My Brother in Hawaii',theme:'三人称単数現在形',qs:[
   {type:'choice',q:'She ___ tennis every Sunday.',choices:['play','plays','playing','played'],answer:'plays',why:'主語が She の一般動詞・現在形は、動詞に s を付けます。'},
   {type:'order',q:'「彼は音楽が好きですか」を英語にしよう。',words:['Does','he','like','music','?'],answer:'Does he like music ?',why:'三単現の疑問文は Does + 主語 + 動詞の原形 です。like に s は付けません。'},
   {type:'choice',q:'My father ___ TV in the morning.',choices:["don't watch","doesn't watches","doesn't watch","isn't watch"],answer:"doesn't watch",why:'三単現の否定文は doesn\'t + 動詞の原形 です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'My sister gets up at six.',choices:['私の姉は6時に起きます。','私の姉は6時に寝ます。','私は6時に起きます。','私の姉は昨日6時に起きました。'],answer:'私の姉は6時に起きます。',why:'get up は「起きる」。主語が三人称単数なので gets になっています。'},
   {type:'choice',q:'He ___ English every day.',choices:['study','studys','studies','studying'],answer:'studies',why:'子音字 + y で終わる語は y を i に変えて es を付けます。'}]},
- {n:6,icon:'🎭',title:'A Rakugo Performer from the U.K.',theme:'代名詞・Whose・Which',qs:[
+ {n:6,icon:'📣',title:'A Rakugo Performer from the U.K.',theme:'代名詞・Whose・Which',qs:[
   {type:'choice',q:'I know ___. He is my friend.',choices:['he','his','him','himself'],answer:'him',why:'動詞のあと（目的語）では him を使います。'},
   {type:'order',q:'「これはだれのかばんですか」を英語にしよう。',words:['Whose','bag','is','this','?'],answer:'Whose bag is this ?',why:'Whose + 名詞で「だれの〜」です。'},
   {type:'choice',q:'This pen is ___.',choices:['my','mine','me','I'],answer:'mine',why:'「私のもの」は mine。my のあとには名詞が必要です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'Which do you like, dogs or cats?',choices:['犬と猫、どちらが好きですか。','犬はどこにいますか。','あなたは猫が好きですか。','これはだれの犬ですか。'],answer:'犬と猫、どちらが好きですか。',why:'Which 〜, A or B? で「AとB、どちら」です。'},
   {type:'choice',q:'Please help ___. We are in trouble.',choices:['we','our','us','ours'],answer:'us',why:'動詞 help のあとは目的格 us です。'}]},
- {n:7,icon:'🇬🇧',title:'An Online Tour of the U.K.',theme:'現在進行形',qs:[
+ {n:7,icon:'🏟️',title:'An Online Tour of the U.K.',theme:'現在進行形',qs:[
   {type:'choice',q:'They ___ soccer now.',choices:['is playing','are playing','plays','play yesterday'],answer:'are playing',why:'主語 They には are、now があるので are playing です。'},
   {type:'order',q:'「あなたは何をしているのですか」を英語にしよう。',words:['What','are','you','doing','?'],answer:'What are you doing ?',why:'現在進行形の疑問文は What + be動詞 + 主語 + -ing です。'},
   {type:'choice',q:'___ she reading a book? — Yes, she is.',choices:['Do','Does','Is','Are'],answer:'Is',why:'現在進行形の疑問文は be動詞を前に出します。主語 she には Is です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'I am reading a book now.',choices:['私は今、本を読んでいます。','私は昨日、本を読みました。','私は本を読むことができます。','私は本を読みたいです。'],answer:'私は今、本を読んでいます。',why:'am reading は「今〜しているところ」という現在進行形です。'},
   {type:'spell',q:'run に ing を付けた形を書こう。',answer:'running',why:'run は最後の n を重ねて running です。'}]},
- {n:8,icon:'🌏',title:'Think Globally, Act Locally',theme:'want to・look + 形容詞',qs:[
+ {n:8,icon:'⏱️',title:'Think Globally, Act Locally',theme:'want to・look + 形容詞',qs:[
   {type:'choice',q:'I want ___ a teacher.',choices:['be','to be','am','being'],answer:'to be',why:'want to + 動詞の原形で「〜したい」です。'},
   {type:'order',q:'「あなたは何を食べたいですか」を英語にしよう。',words:['What','do','you','want','to','eat','?'],answer:'What do you want to eat ?',why:'What do you want to ...? の形です。'},
   {type:'choice',q:'You look ___. Are you OK?',choices:['tired','tire','tiring','tiredly'],answer:'tired',why:'look + 形容詞で「〜に見える」です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'I want to go to Australia.',choices:['私はオーストラリアへ行きたいです。','私はオーストラリアへ行きました。','私はオーストラリアに住んでいます。','私はオーストラリアから来ました。'],answer:'私はオーストラリアへ行きたいです。',why:'want to go で「行きたい」です。'},
   {type:'choice',q:'She tries ___ English every day.',choices:['speak','to speak','speaks','spoke'],answer:'to speak',why:'try to + 動詞の原形で「〜しようとする」です。'}]},
- {n:9,icon:'❄️',title:'Winter Vacation',theme:'一般動詞の過去形',qs:[
+ {n:9,icon:'🏅',title:'Winter Vacation',theme:'一般動詞の過去形',qs:[
   {type:'choice',q:'We ___ to the park last Sunday.',choices:['go','goes','went','going'],answer:'went',why:'last Sunday は過去。go の過去形は went です。'},
   {type:'order',q:'「あなたは昨日、英語を勉強しましたか」を英語にしよう。',words:['Did','you','study','English','yesterday','?'],answer:'Did you study English yesterday ?',why:'過去の疑問文は Did + 主語 + 動詞の原形 です。'},
   {type:'choice',q:'He ___ soccer yesterday.',choices:["didn't played","didn't play","doesn't play","isn't play"],answer:"didn't play",why:'過去の否定文は didn\'t + 動詞の原形 です。'},
   {type:'listen',q:'英語を聞いて、正しい意味を選ぼう。',speak:'We visited Kyoto last month.',choices:['私たちは先月、京都を訪れました。','私たちは来月、京都を訪れます。','私たちは京都に住んでいます。','私たちは京都へ行きたいです。'],answer:'私たちは先月、京都を訪れました。',why:'visited は visit の過去形、last month は「先月」です。'},
   {type:'spell',q:'「昨日」を英語で書こう。',answer:'yesterday',why:'yester-day と分けて覚えると書きやすいよ。'}]},
- {n:10,icon:'🎓',title:"This Year's Memories",theme:'be動詞の過去形・There is',qs:[
+ {n:10,icon:'🏆',title:"This Year's Memories",theme:'be動詞の過去形・There is',qs:[
   {type:'choice',q:'I ___ very busy yesterday.',choices:['am','is','was','were'],answer:'was',why:'主語 I の過去形は was です。'},
   {type:'order',q:'「彼らはそのとき、サッカーをしていました」を英語にしよう。',words:['They','were','playing','soccer','then','.'],answer:'They were playing soccer then .',why:'過去進行形は was/were + -ing です。主語 They には were です。'},
   {type:'choice',q:'___ a library near my house.',choices:['There is','There are','It is','This are'],answer:'There is',why:'「〜があります」は There is + 単数名詞 です。'},
@@ -217,7 +224,7 @@ let textbookData=null;
 let unit=null, idx=0, selected='', picked=[], wrong=[], score=0, checked=false;
 let state=JSON.parse(localStorage.getItem('english-dojo-v2')||'{}');
 if(state.xp===undefined)state.xp=Number(localStorage.getItem('english-dojo-xp')||0);
-state.best=state.best||{}; state.perfect=state.perfect||{}; state.vocabBest=state.vocabBest||{}; state.rewards=state.rewards||{}; Object.keys(state.perfect).forEach(k=>{if(state.perfect[k])state.rewards[k]=true});
+state.best=state.best||{}; state.perfect=state.perfect||{}; state.vocabBest=state.vocabBest||{}; state.rewards=state.rewards||{}; state.playersUnlocked=Math.max(0,Math.min(41,Number(state.playersUnlocked)||0));
 const app=document.getElementById('app');
 function save(){localStorage.setItem('english-dojo-v2',JSON.stringify(state));document.getElementById('xp').textContent=state.xp}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -338,7 +345,7 @@ async function importProgress(input){
     const data=JSON.parse(await file.text());
     const src=data&&data.state?data.state:data;
     if(!src||typeof src!=='object'||src.xp===undefined)throw new Error('形式が違います');
-    const clean={xp:Math.max(0,Number(src.xp)||0),best:{},perfect:{},vocabBest:{},rewards:{}};
+    const clean={xp:Math.max(0,Number(src.xp)||0),best:{},perfect:{},vocabBest:{},rewards:{},playersUnlocked:Math.max(0,Math.min(41,Number(src.playersUnlocked)||0))};
     for(let n=1;n<=10;n++){
       if(src.best&&src.best[n]!==undefined)clean.best[n]=Math.min(10,Math.max(0,Number(src.best[n])||0));
       if(src.vocabBest&&src.vocabBest[n]!==undefined)clean.vocabBest[n]=Math.min(10,Math.max(0,Number(src.vocabBest[n])||0));
@@ -346,7 +353,7 @@ async function importProgress(input){
       if((src.rewards&&src.rewards[n])||clean.perfect[n])clean.rewards[n]=true;
     }
     const cleared=Object.keys(clean.perfect).length;
-    if(!confirm('進捗を取り込む？\nXP '+clean.xp+'、クリア '+cleared+' Unit\n今のこのブラウザの進捗は上書きされます。')){input.value='';return}
+    if(!confirm('進捗を取り込む？\nXP '+clean.xp+'、クリア '+cleared+' Unit、選手 '+clean.playersUnlocked+'人\n今のこのブラウザの進捗は上書きされます。')){input.value='';return}
     state=clean;save();renderMap();
     alert('進捗を取り込んだよ。');
   }catch(e){alert('取り込めなかったよ。進捗のJSONファイルを選んでね。')}
@@ -354,9 +361,9 @@ async function importProgress(input){
 }
 
 function resetProgress(){
-  if(!confirm('記録を消して、最初からにする？\nXP・ベスト・旗・開いたご褒美写真が消えます。\n教科書データは消えません。\n消す前に残したい場合は、先に「進捗を書き出す」を使ってね。'))return;
+  if(!confirm('記録を消して、最初からにする？\nXP・ベスト・旗・集めた選手カードが消えます。\n教科書データは消えません。\n消す前に残したい場合は、先に「進捗を書き出す」を使ってね。'))return;
   if(!confirm('本当に消す？この操作は戻せません。'))return;
-  state={xp:0,best:{},perfect:{},vocabBest:{},rewards:{}};save();renderMap();
+  state={xp:0,best:{},perfect:{},vocabBest:{},rewards:{},playersUnlocked:0};save();renderMap();
   alert('記録を消したよ。最初から取り組めるよ。');
 }
 function textbookSentences(n){
@@ -397,26 +404,18 @@ function startAdvanced(n){
   document.getElementById('bar-wrap').style.display='block';renderQ();
 }
 
-const WORLD={
-1:{place:'日本・富士山',bg:'images/unit1-fuji.jpg',reward:'モロッコ・サハラ砂漠のラクダ',rewardImg:'images/reward1-camel.jpg',message:'砂漠を歩くラクダの影。世界は広い！',detail:'モロッコのサハラ砂漠。ラクダは水の少ない砂漠を歩くのが得意で、「砂漠の船」と呼ばれるよ。'},
-2:{place:'カナダ・ナイアガラの滝',bg:'images/unit2-niagara.jpg',reward:'スペイン・バルセロナのカンプ・ノウ',rewardImg:'images/reward2-camp-nou.jpg',message:'巨大スタジアムに到着。声援が聞こえてきそう！',detail:'スペイン・バルセロナにある、FCバルセロナの本拠地スタジアム。サッカー少年にはたまらない場所だね。'},
-3:{place:'オランダ・キンデルダイクの風車',bg:'images/unit3-kinderdijk.jpg',reward:'南極のペンギン',rewardImg:'images/reward3-penguins.jpg',message:'氷の世界からペンギンがジャンプ！',detail:'南極の海と氷の世界。ペンギンは泳ぐのが得意で、水から氷の上へジャンプすることもあるよ。'},
-4:{place:'ニュージーランド・ミルフォード・サウンド',bg:'images/unit4-milford.jpg',reward:'パンダ',rewardImg:'images/reward4-panda.jpg',message:'竹をもぐもぐ。のんびり休憩しよう。',detail:'中国が原産地のパンダ。主食は竹で、1日の多くを食べて過ごすよ。'},
-5:{place:'アメリカ・ハワイのワイキキ',bg:'images/unit5-hawaii.jpg',reward:'オーストラリアのカンガルー',rewardImg:'images/reward5-kangaroo.jpg',message:'草原でカンガルーに出会った！',detail:'オーストラリアのカンガルー。大きな後ろ足で跳び、おなかの袋で子どもを育てるよ。'},
-6:{place:'イギリス・ロンドン',bg:'images/unit6-london.jpg',reward:'フランス・パリのエッフェル塔',rewardImg:'images/reward6-paris.jpg',message:'夕日のパリ。次の旅も楽しみだね。',detail:'フランス・パリのシンボル、エッフェル塔。鉄でできた塔で、夕日や夜景でも有名だよ。'},
-7:{place:'イギリス・ストーンヘンジ',bg:'images/unit7-stonehenge.jpg',reward:'エジプト・ギザのピラミッド',rewardImg:'images/reward7-pyramids.jpg',message:'何千年も前の世界へタイムトリップ！',detail:'エジプト・ギザのピラミッド。何千年も前に作られた、古代エジプト王のお墓とされる建物だよ。'},
-8:{place:'タンザニア・セレンゲティ',bg:'images/unit8-serengeti.jpg',reward:'インド・タージ・マハル',rewardImg:'images/reward8-taj-mahal.jpg',message:'朝日に光る白い宮殿のような建物。',detail:'インドのタージ・マハル。白い大理石でできた建物で、朝日に照らされる姿が有名だよ。'},
-9:{place:'スイス・マッターホルン',bg:'images/unit9-matterhorn.jpg',reward:'ギリシャ・サントリーニ島',rewardImg:'images/reward9-santorini.jpg',message:'青い屋根と海。地中海の風を感じよう。',detail:'ギリシャ・サントリーニ島。エーゲ海に浮かぶ、白い建物と青い屋根の景色で有名だよ。'},
-10:{place:'ペルー・マチュピチュ',bg:'images/unit10-machu-picchu.jpg',reward:'アイスランドのオーロラ',rewardImg:'images/reward10-aurora.jpg',message:'夜空にゆれる光。世界旅行のフィナーレ！',detail:'アイスランドの夜空に現れるオーロラ。太陽から来た粒が空気とぶつかって光る現象だよ。'}
-};
-const BONUS_TRAINS=[
-{need:3,name:'スイス・氷河特急（Glacier Express）',img:'images/bonus-glacier-express.jpg',message:'高い橋を渡る赤い列車。3 Unitクリアのご褒美！',detail:'スイスを走る観光列車。ツェルマットとサンモリッツを結び、291の橋と91のトンネルを通るよ。写真は世界遺産の鉄道区間にあるラントヴァッサー橋。'},
-{need:7,name:'ドイツ・高速列車ICE',img:'images/bonus-ice.jpg',message:'白い高速列車ICE。7 Unitクリアのご褒美！',detail:'ドイツ鉄道の高速列車Intercity Express（ICE）。ドイツの都市どうしを結び、速い区間では時速300kmほどで走るよ。白い車体と赤いラインが目印。'}
-];
-function setWorldBackground(n,img){const w=WORLD[n]||WORLD[1];document.body.style.backgroundImage='linear-gradient(rgba(244,247,242,.50),rgba(244,247,242,.70)),url('+(img||w.bg)+')'}
-function heroHtml(n,label,title,sub,img){const w=WORLD[n];return '<div class="hero" style="background-image:url('+(img||w.bg)+')"><div class="hero-text"><span class="place-tag">✈️ '+esc(label)+'</span><h2>'+esc(title)+'</h2><p>'+esc(sub)+'</p></div></div>'}
-function creditsHtml(){return '<details class="credits"><summary>写真の出典・ライセンス</summary><p>背景とご褒美写真はWikimedia Commonsの自由ライセンス写真を使用し、サイズ変更・切り抜きをしています。詳しい出典は同梱のPHOTO_CREDITS.mdにまとめています。</p></details>'}
-
+const SOCCER_UNITS={"1": {"icon": "⚽", "label": "キックオフ"}, "2": {"icon": "👟", "label": "ドリブル"}, "3": {"icon": "🎽", "label": "ユニフォーム"}, "4": {"icon": "🥅", "label": "ゴール前"}, "5": {"icon": "🧤", "label": "ゴールキーパー"}, "6": {"icon": "📣", "label": "応援"}, "7": {"icon": "🏟️", "label": "スタジアム"}, "8": {"icon": "⏱️", "label": "試合時間"}, "9": {"icon": "🏅", "label": "優勝メダル"}, "10": {"icon": "🏆", "label": "トロフィー"}};
+const PLAYERS=[{"name": "リオネル・メッシ", "en": "Lionel Messi", "pos": "FW", "country": "アルゼンチン", "club": "インテル・マイアミ", "star": "★★", "skill": "神速のボディフェイント・精密FK", "fact": "史上最多8度のバロンドール受賞。サッカー界の「神」として不動の人気。", "slug": "messi", "img": "images/players/messi.jpg"}, {"name": "クリスティアーノ・ロナウド", "en": "Cristiano Ronaldo", "pos": "FW", "country": "ポルトガル", "club": "アル・ナスル", "star": "★★", "skill": "無回転シュート・圧倒的跳躍力のヘッド", "fact": "圧倒的な得点記録とストイックさ。「Siuuu!」のポーズは世界共通。", "slug": "cristiano-ronaldo", "img": "images/players/cristiano-ronaldo.jpg"}, {"name": "キリアン・エムバペ", "en": "Kylian Mbappé", "pos": "FW", "country": "フランス", "club": "レアル・マドリード", "star": "★★", "skill": "爆速の縦突破・ニアを射抜くシュート", "fact": "異次元のスピードと決定力を持つ現代最強FWの筆頭。", "slug": "mbappe", "img": "images/players/mbappe.jpg"}, {"name": "アーリング・ハーランド", "en": "Erling Haaland", "pos": "FW", "country": "ノルウェー", "club": "マンチェスター・C", "star": "★★", "skill": "規格外のフィジカル突破・曲芸ボレー", "fact": "圧倒的なパワーとスピードでゴールを量産する「怪物」ストライカー。", "slug": "haaland", "img": "images/players/haaland.jpg"}, {"name": "アンドレス・イニエスタ", "en": "Andrés Iniesta", "pos": "MF", "country": "スペイン", "club": "元バルセロナ・ヴィッセル神戸等", "star": "★★", "skill": "ダブルタッチ（ラ・クロケタ）", "fact": "Jリーグでもプレーした天才MF。狭い局面を打開する技術の教科書。", "slug": "iniesta", "img": "images/players/iniesta.jpg"}, {"name": "ネイマール", "en": "Neymar", "pos": "FW", "country": "ブラジル", "club": "サントス", "star": "★", "skill": "ヒールリフト（レインボー）・エラシコ", "fact": "見ていて一番楽しい圧倒的テクニシャン。スーパープレー動画が大人気。", "slug": "neymar", "img": "images/players/neymar.jpg"}, {"name": "ラミン・ヤマル", "en": "Lamine Yamal", "pos": "FW", "country": "スペイン", "club": "バルセロナ", "star": "★", "skill": "カットインからの左足コントロールカーブ", "fact": "10代にして世界トップクラス。世代が近く最も憧れられる存在。", "slug": "yamal", "img": "images/players/yamal.jpg"}, {"name": "ヴィニシウス・ジュニオール", "en": "Vinícius Júnior", "pos": "FW", "country": "ブラジル", "club": "レアル・マドリード", "star": "", "skill": "超高速シザース・アウトサイドパス", "fact": "華麗なフェイントと圧倒的スピードで左サイドを切り裂くドリブラー。", "slug": "vinicius", "img": "images/players/vinicius.jpg"}, {"name": "ハリー・ケイン", "en": "Harry Kane", "pos": "FW", "country": "イングランド", "club": "バイエルン", "star": "", "skill": "両足からの正確なミドル・完璧ポストプレー", "fact": "圧倒的な得点力を誇る世界屈指の万能型点取り屋。2026年バロンドール受賞。", "slug": "kane", "img": "images/players/kane.jpg"}, {"name": "モハメド・サラー", "en": "Mohamed Salah", "pos": "FW", "country": "エジプト", "club": "トラブゾンスポル（元リヴァプール）", "star": "", "skill": "右サイドからのカットイン・高確率PK", "fact": "リヴァプールで長年エースとして活躍した「エジプトの王」。現在はトルコのトラブゾンスポルでプレー。", "slug": "salah", "img": "images/players/salah.jpg"}, {"name": "ウスマン・デンベレ", "en": "Ousmane Dembélé", "pos": "FW", "country": "フランス", "club": "パリ・サンジェルマン", "star": "", "skill": "両足どちらでも仕掛ける変幻自在ドリブル", "fact": "両足を自在に操るトリッキーなドリブラー。バロンドール受賞の実力者。", "slug": "dembele", "img": "images/players/dembele.jpg"}, {"name": "ロベルト・レヴァンドフスキ", "en": "Robert Lewandowski", "pos": "FW", "country": "ポーランド", "club": "シカゴ・ファイアー（元バルセロナ）", "star": "★", "skill": "ワンタッチゴール・アクロバティックボレー", "fact": "どんな体勢からでも決める決定力。9分間で5得点の伝説を持つ点取り屋。", "slug": "lewandowski", "img": "images/players/lewandowski.jpg"}, {"name": "アントワーヌ・グリーズマン", "en": "Antoine Griezmann", "pos": "FW", "country": "フランス", "club": "オーランド・シティ（元アトレティコ）", "star": "", "skill": "華麗なトラップ・ダイレクトパス", "fact": "得点もアシストも守備もこなす万能FW。個性的なゴールパフォーマンスも人気。", "slug": "griezmann", "img": "images/players/griezmann.jpg"}, {"name": "ソン・フンミン", "en": "Son Heung-min", "pos": "FW", "country": "韓国", "club": "LAFC（元トッテナム）", "star": "", "skill": "両足からの弾丸シュート・高速カウンター", "fact": "アジア史上最高のFW。プレミアリーグ得点王に輝いたスピードスター。", "slug": "son", "img": "images/players/son.jpg"}, {"name": "ブカヨ・サカ", "en": "Bukayo Saka", "pos": "FW", "country": "イングランド", "club": "アーセナル", "star": "", "skill": "カットインからの左足シュート", "fact": "右サイドからの鋭い仕掛けでゴールを量産するイングランドの顔。", "slug": "saka", "img": "images/players/saka.jpg"}, {"name": "ラフィーニャ", "en": "Raphinha", "pos": "FW", "country": "ブラジル", "club": "バルセロナ", "star": "★", "skill": "高速ドリブル・強烈なミドルシュート", "fact": "ブラジル人らしいキレのある仕掛けと決定力で大暴れするアタッカー。", "slug": "raphinha", "img": "images/players/raphinha.jpg"}, {"name": "フリアン・アルバレス", "en": "Julián Álvarez", "pos": "FW", "country": "アルゼンチン", "club": "アトレティコ", "star": "", "skill": "積極的プレッシング・冷静なフィニッシュ", "fact": "W杯王者アルゼンチンを支える万能ストライカー。「スパイダー」の愛称で人気。", "slug": "alvarez", "img": "images/players/alvarez.jpg"}, {"name": "ロドリゴ", "en": "Rodrygo", "pos": "FW", "country": "ブラジル", "club": "レアル・マドリード", "star": "★", "skill": "狭いスペースでのダブルタッチ・大舞台決定力", "fact": "CLなど重要な試合で必ずゴールを決める「お祭り男」。", "slug": "rodrygo", "img": "images/players/rodrygo.jpg"}, {"name": "ラウタロ・マルティネス", "en": "Lautaro Martínez", "pos": "FW", "country": "アルゼンチン", "club": "インテル", "star": "★", "skill": "強靭なフィジカル・反転シュート", "fact": "「エル・トロ（猛牛）」の異名を持つ、気迫あふれるセリエAの絶対的エース。", "slug": "lautaro-martinez", "img": "images/players/lautaro-martinez.jpg"}, {"name": "ロナウド（元ブラジル代表）", "en": "Ronaldo Nazário", "pos": "FW", "country": "ブラジル", "club": "元レアル・マドリード等", "star": "★", "skill": "エラシコ・高速シザース（フェイント）", "fact": "「フェノーメノ（怪物）」と呼ばれた史上最強のストライカー。ゲームでも最強格。", "slug": "ronaldo-nazario", "img": "images/players/ronaldo-nazario.jpg"}, {"name": "ズラタン・イブラヒモヴィッチ", "en": "Zlatan Ibrahimović", "pos": "FW", "country": "スウェーデン", "club": "元ミラン・PSG等", "star": "★", "skill": "曲芸オーバーヘッド・カンフーキック", "fact": "テコンドー仕込みの曲芸ゴールとビッグマウスで愛されるカリスマ。", "slug": "zlatan-ibrahimovic", "img": "images/players/zlatan-ibrahimovic.jpg"}, {"name": "ルイス・スアレス", "en": "Luis Suárez", "pos": "FW", "country": "ウルグアイ", "club": "インテル・マイアミ（元バルセロナ）", "star": "★", "skill": "股抜きドリブル・アクロバティックボレー", "fact": "メッシ・ネイマールと史上最強3トップ「MSN」を形成した野性味あふれる点取り屋。", "slug": "luis-suarez", "img": "images/players/luis-suarez.jpg"}, {"name": "カリム・ベンゼマ", "en": "Karim Benzema", "pos": "FW", "country": "フランス", "club": "無所属（元レアル・マドリード）", "star": "★", "skill": "ポストプレー・絶妙な抜け出し", "fact": "バロンドール受賞者。味方を活かしながら自らもゴールを量産する完璧な9番。", "slug": "karim-benzema", "img": "images/players/karim-benzema.jpg"}, {"name": "ガレス・ベイル", "en": "Gareth Bale", "pos": "FW", "country": "ウェールズ", "club": "元レアル・マドリード等", "star": "", "skill": "爆速の縦突破・超ロングミドル", "fact": "相手を置き去りにする圧倒的スピードと、CL決勝の伝説的オーバーヘッドが有名。", "slug": "gareth-bale", "img": "images/players/gareth-bale.jpg"}, {"name": "ティエリ・アンリ", "en": "Thierry Henry", "pos": "FW", "country": "フランス", "club": "元アーセナル等", "star": "", "skill": "コントロールカーブ（巻いて決めるシュート）", "fact": "プレミアリーグ無敗優勝の立役者。華麗なドリブルと優雅なフィニッシュの代名詞。", "slug": "thierry-henry", "img": "images/players/thierry-henry.jpg"}, {"name": "ウェイン・ルーニー", "en": "Wayne Rooney", "pos": "FW", "country": "イングランド", "club": "元マンチェスター・U等", "star": "", "skill": "強烈なミドルシュート・魂のオーバーヘッド", "fact": "闘志むき出しのプレーと圧倒的なパワーで「悪童」と呼ばれた英雄。", "slug": "wayne-rooney", "img": "images/players/wayne-rooney.jpg"}, {"name": "三笘 薫", "en": "Kaoru Mitoma", "pos": "FW", "country": "日本", "club": "ブライトン", "star": "★", "skill": "「人間離れした」緩急の縦突破ドリブル", "fact": "独特のテンポで相手DFを置き去りにする世界屈指のドリブラー。", "slug": "kaoru-mitoma", "img": "images/players/kaoru-mitoma.jpg"}, {"name": "久保 建英", "en": "Takefusa Kubo", "pos": "FW", "country": "日本", "club": "レアル・ソシエダ", "star": "★", "skill": "相手を逆手に取る切り返し・左足シュート", "fact": "高い技術と決定力でチームを牽引する日本のエース格。", "slug": "takefusa-kubo", "img": "images/players/takefusa-kubo.jpg"}, {"name": "冨安 健洋", "en": "Takehiro Tomiyasu", "pos": "DF", "country": "日本", "club": "クリスタル・パレス", "star": "", "skill": "圧倒的対人守備・両足での精密フィード", "fact": "世界屈指の強豪で対人の強さを誇る日本史上最高のDFの一人。", "slug": "takehiro-tomiyasu", "img": "images/players/takehiro-tomiyasu.jpg"}, {"name": "大迫 勇也", "en": "Yuya Osako", "pos": "FW", "country": "日本", "club": "ヴィッセル神戸", "star": "★", "skill": "強靭なポストプレー・正確なヘディング", "fact": "「大迫、半端ない」で知られるヴィッセル神戸の絶対的エース。2023年にJ1得点王とMVPを獲得し、神戸のJ1初優勝に貢献。2026年12月にJ1通算100ゴールを達成。", "slug": "osako", "img": "images/players/osako.jpg"}, {"name": "ジュード・ベリンガム", "en": "Jude Bellingham", "pos": "MF", "country": "イングランド", "club": "レアル・マドリード", "star": "", "skill": "ゴール前への飛び出し・両手広げポーズ", "fact": "得点力抜群の万能MF。ゴールパフォーマンスも中学生に大人気。", "slug": "bellingham", "img": "images/players/bellingham.jpg"}, {"name": "コール・パーマー", "en": "Cole Palmer", "pos": "MF", "country": "イングランド", "club": "チェルシー", "star": "", "skill": "冷静すぎるPK・コールド（寒がる）ポーズ", "fact": "涼しい顔で決定的な仕事をするスター。ポーズがSNSで大流行。", "slug": "cole-palmer", "img": "images/players/cole-palmer.jpg"}, {"name": "ペドリ", "en": "Pedri", "pos": "MF", "country": "スペイン", "club": "バルセロナ", "star": "", "skill": "魔法のボールタッチ・スルーパス", "fact": "圧倒的なパスセンスで試合を操るバルセロナの若き司令塔。", "slug": "pedri", "img": "images/players/pedri.jpg"}, {"name": "ロドリ", "en": "Rodri", "pos": "MF", "country": "スペイン", "club": "バルセロナ（元マンチェスター・C）", "star": "★", "skill": "試合支配のパスワーク・強烈ミドル", "fact": "攻守の要としてチームを支えるバロンドール受賞の最強アンカー。", "slug": "rodri", "img": "images/players/rodri.jpg"}, {"name": "ケヴィン・デ・ブライネ", "en": "Kevin De Bruyne", "pos": "MF", "country": "ベルギー", "club": "ナポリ（元マンチェスター・C）", "star": "", "skill": "針の穴を通す精密クロス・弾丸ミドル", "fact": "アシストを連発する世界最高のパス職人。", "slug": "de-bruyne", "img": "images/players/de-bruyne.jpg"}, {"name": "ロナウジーニョ", "en": "Ronaldinho", "pos": "MF", "country": "ブラジル", "club": "元バルセロナ等", "star": "★", "skill": "エラシコ・ノールックパス", "fact": "笑顔で相手を翻弄する「ファンタジスタ」。トリックプレー動画の定番。", "slug": "ronaldinho", "img": "images/players/ronaldinho.jpg"}, {"name": "ジネディーヌ・ジダン", "en": "Zinedine Zidane", "pos": "MF", "country": "フランス", "club": "元レアル・マドリード等", "star": "", "skill": "マルセイユ・ルーレット・伝説のボレー", "fact": "優雅なボールコントロールで世界を魅了した伝説の司令塔。", "slug": "zidane", "img": "images/players/zidane.jpg"}, {"name": "ルカ・モドリッチ", "en": "Luka Modrić", "pos": "MF", "country": "クロアチア", "club": "ミラン（元レアル・マドリード）", "star": "★", "skill": "魔法のアウトサイドキック", "fact": "長年レアルの中盤を支えたバロンドール受賞者。", "slug": "modric", "img": "images/players/modric.jpg"}, {"name": "トニ・クロース", "en": "Toni Kroos", "pos": "MF", "country": "ドイツ", "club": "元レアル・マドリード等", "star": "", "skill": "「精密機械」のロングパス・グラウンダーミドル", "fact": "圧倒的なパス成功率と正確なキックで試合を支配した名手。", "slug": "kroos", "img": "images/players/kroos.jpg"}, {"name": "セルヒオ・ラモス", "en": "Sergio Ramos", "pos": "DF", "country": "スペイン", "club": "無所属（元レアル・マドリード）", "star": "★", "skill": "魂のスライディング・劇的ヘディング弾", "fact": "闘志あふれる守備と勝負強さで知られる最強のDFリーダー。", "slug": "ramos", "img": "images/players/ramos.jpg"}, {"name": "マヌエル・ノイアー", "en": "Manuel Neuer", "pos": "GK", "country": "ドイツ", "club": "バイエルン", "star": "", "skill": "ペナルティエリア外への超飛び出し（スイーパー）", "fact": "広い守備範囲と驚異の反射神経でGKの常識を変えた守護神。", "slug": "neuer", "img": "images/players/neuer.jpg"}];
+function setSoccerBackground(){document.body.style.backgroundImage=''}
+function heroHtml(n,label,title,sub){return '<div class="hero"><div class="hero-text"><span class="place-tag">'+esc(SOCCER_UNITS[n].icon+' '+label)+'</span><h2>'+esc(title)+'</h2><p>'+esc(sub)+'</p></div></div>'}
+function playerCardHtml(p,locked){
+ if(locked)return '<div class="player-card locked-card"><div class="locked-ball">⚽</div><h3>？？？</h3><p>項目をクリアすると<br>新しい選手が開くよ</p></div>';
+ return '<div class="player-card"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="lazy"><div class="pc-body"><span class="rare">'+esc((p.star?p.star+' ':'')+p.club)+'</span><h3>'+esc(p.name)+'</h3><p><b>'+esc(p.en)+'</b><br>'+esc(p.country)+' ／ '+esc(p.pos)+'</p><p><b>'+esc(p.skill)+'</b></p><p>'+esc(p.fact)+'</p></div></div>';
+}
+function playerAlbumHtml(){
+ return '<section class="player-box"><h2>🏆 世界のサッカー選手図鑑</h2><p class="hint" style="text-align:center">集めた選手：<strong>'+state.playersUnlocked+' / '+PLAYERS.length+' 人</strong><br>Unit内の項目を1つ終えるごとに、ゴール動画が流れて選手カードが1枚開くよ。</p><div class="player-grid">'+PLAYERS.map((p,i)=>playerCardHtml(p,i>=state.playersUnlocked)).join('')+'</div><p class="player-credits">選手写真はWikimedia Commonsの自由ライセンス写真を使用し、サイズ変更・切り抜きをしています。出典はPHOTO_CREDITS.mdにまとめています。所属は2026年12月21日時点です。</p></section>';
+}
+function creditsHtml(){return ''}
 /* ===== マップ画面 ===== */
 function renderMap(){
   window.scrollTo(0,0);
@@ -424,14 +423,14 @@ function renderMap(){
   document.getElementById('bar-wrap').style.display='none';
   save();
   const cleared=UNITS.filter(u=>state.perfect[u.n]).length;
-  const nextUnit=(UNITS.find(u=>!state.perfect[u.n])||UNITS[UNITS.length-1]).n; setWorldBackground(nextUnit);
-  app.innerHTML=heroHtml(nextUnit,'世界旅行マップ','英語で世界を旅しよう','次の目的地は'+WORLD[nextUnit].place+'。Unitをクリアすると、別の場所のご褒美写真が集まるよ。')+'<div class="map-head"><span class="tag">進捗マップ</span>'
-    +'<p class="hint">地点をタップして課題に挑戦しよう。<br>全問正解すると旗🚩とご褒美写真がもらえるよ。クリア済みUnitの2周目は、背景とご褒美写真が入れ替わるよ。今のクリア：<strong>'+cleared+' / '+UNITS.length+' Unit</strong></p>'
+  const nextUnit=(UNITS.find(u=>!state.perfect[u.n])||UNITS[UNITS.length-1]).n; setSoccerBackground();
+  app.innerHTML=heroHtml(nextUnit,'サッカー図鑑マップ','英語でゴールを決めよう','項目をクリアするごとに、ゴール動画と選手カードが開くよ。集めた選手は'+state.playersUnlocked+' / '+PLAYERS.length+'人。')+'<div class="map-head"><span class="tag">進捗マップ</span>'
+    +'<p class="hint">地点をタップして課題に挑戦しよう。<br>全問正解すると旗🚩が立つよ。項目を終えるごとに選手カードが1枚開くよ。今のクリア：<strong>'+cleared+' / '+UNITS.length+' Unit</strong></p>'
     +'<button class="sound-test" onclick="soundTest(this)">🔊 音のテスト（ピンポン＋英語）</button>'
     +'<label class="sound-test" style="cursor:pointer">📥 教科書データを取り込む<input type="file" accept=".json,application/json" style="display:none" onchange="importTextbook(this)"></label>'
     +'<button class="sound-test" onclick="exportProgress()">💾 進捗を書き出す</button>'
     +'<label class="sound-test" style="cursor:pointer">📂 進捗を取り込む<input type="file" accept=".json,application/json" style="display:none" onchange="importProgress(this)"></label>'
-    +'<p class="hint">進捗ファイルにはXP・ベスト・旗・ご褒美写真の記録が入ります。教科書データは含みません。</p>'
+    +'<p class="hint">進捗ファイルにはXP・ベスト・旗・選手図鑑の記録が入ります。教科書データは含みません。</p>'
     +'<button class="sound-test" style="color:#b03a3a;border-color:#e3b7b7" onclick="resetProgress()">🗑 記録を消す</button>'
     +(textbookData?'<p class="hint">教科書データ取り込み済み（Unit '+Object.keys(textbookData.units).join('・')+'）。このスマホの中だけに保存されています。<br><button class="ghost" style="width:auto" onclick="deleteTextbook()">取り込んだデータを消す</button></p>':'<p class="hint">標準問題（教科書の英文）を使うには、教科書データを取り込んでね。</p>')
     +'</div>'
@@ -439,35 +438,33 @@ function renderMap(){
     +UNITS.map(u=>{
         const best=state.best[u.n], perfect=state.perfect[u.n];
         return '<button class="unit" onclick="startUnit('+u.n+')">'
-          +'<span class="node'+(perfect?' done':'')+'" style="background-image:url('+WORLD[u.n].bg+')">'
+          +'<span class="node'+(perfect?' done':'')+'">'
           +(perfect?'<span class="flag">🚩</span>':'')
           +'<span class="icon">'+u.icon+'</span><span class="unum">UNIT '+u.n+'</span>'
           +(perfect?'<span class="clear-badge">✓ クリア</span>':'')
           +'</span>'
           +'<span class="unit-label"><b>'+esc(u.title)+'</b><span>'+esc(u.theme)+'</span>'
-          +'<span>'+esc(WORLD[u.n].place)+'</span>'
+          +'<span>'+esc(SOCCER_UNITS[u.n].label)+'</span>'
           +(best!==undefined?'<span class="best">課題ベスト '+best+' / '+u.qs.length+'</span>':'<span>課題はまだ</span>')
           +(VOCAB[u.n]?(state.vocabBest[u.n]!==undefined?'<span class="best">単語ベスト '+state.vocabBest[u.n]+' / 10</span>':'<span>単語はまだ</span>'):'')
           +'</span></button>';
       }).join('')
     +'</div>'
-    +'<h2 style="text-align:center">📸 世界旅行アルバム</h2><p class="hint" style="text-align:center">Unitの課題を全問正解すると写真が開くよ（'+Object.keys(state.rewards).filter(k=>state.rewards[k]).length+BONUS_TRAINS.filter(t=>cleared>=t.need).length+' / 12）</p>'
-    +'<div class="album">'+UNITS.map(u=>{const got=state.rewards[u.n];return '<div class="album-item'+(got?'':' locked')+'"><img src="'+WORLD[u.n].rewardImg+'" alt="'+esc(got?WORLD[u.n].reward:'まだ開いていないご褒美写真')+'"><div><b>Unit '+u.n+'</b><br>'+esc(got?WORLD[u.n].reward:'？？？（クリアで開く）')+'</div></div>'}).join('')+BONUS_TRAINS.map(t=>{const got=cleared>=t.need;return '<div class="album-item'+(got?'':' locked')+'"><img src="'+t.img+'" alt="'+esc(got?t.name:'まだ開いていない電車の写真')+'"><div><b>🚃 ボーナス電車</b><br>'+esc(got?t.name:t.need+' Unitクリアで開く')+(got?'<br>'+esc(t.message)+'<br>'+esc(t.detail):'')+'</div></div>'}).join('')+'</div>'
-    +creditsHtml();
+    +playerAlbumHtml()
 }
 
 /* ===== 課題画面 ===== */
 function startUnit(n){
   window.scrollTo(0,0);
   ensureAudio();
-  const u=UNITS.find(x=>x.n===n);unit=null;setWorldBackground(n);
+  const u=UNITS.find(x=>x.n===n);unit=null;setSoccerBackground();
   document.getElementById('bar-wrap').style.display='none';
   save();
   app.innerHTML='<button class="back" onclick="renderMap()">← マップにもどる</button>'
-    +heroHtml(n,state.perfect[n]?'2周目・'+WORLD[n].reward:WORLD[n].place,'Unit '+u.n+' '+u.title,u.theme,state.perfect[n]?WORLD[n].rewardImg:null)
+    +heroHtml(n,SOCCER_UNITS[n].label,'Unit '+u.n+' '+u.title,u.theme)
     +'<div class="result">'
     +'<p class="hint">'+esc(u.theme)+'</p>'
-    +(state.rewards[u.n]?'<img class="reward-img" src="'+WORLD[u.n].rewardImg+'" alt="'+esc(WORLD[u.n].reward)+'"><p class="hint"><strong>ご褒美：'+esc(WORLD[u.n].reward)+'</strong><br>'+esc(WORLD[u.n].message)+'<br>'+esc(WORLD[u.n].detail||'')+'</p>':'<p class="hint">課題を全問正解すると、ご褒美写真が開くよ。</p>')
+    +'<p class="hint">項目を終えるごとに、ゴール動画と選手カードが開くよ。今は '+state.playersUnlocked+' / '+PLAYERS.length+' 人集まっているよ。</p>'
     +'<button class="primary" onclick="startGrammar('+u.n+')">課題に挑戦（10問）'+(state.perfect[u.n]?'　🚩クリア済み':'')+'</button>'
     +(textbookSentences(u.n).length?'<button class="primary" style="background:#3d7ea6" onclick="startStandard('+u.n+')">標準問題・教科書の英文（10問）</button>':'')
     +(ADVANCED[u.n]?'<button class="primary" style="background:#7a5fa3" onclick="startAdvanced('+u.n+')">発展問題・単語置き換え（10問）</button>':'')
@@ -499,7 +496,7 @@ function startVocab(n){
 }
 function renderQ(){
   window.scrollTo(0,0);
-  if(unit)setWorldBackground(unit.n,unit.secondLap?WORLD[unit.n].rewardImg:null);
+  setSoccerBackground();
   save();
   document.getElementById('progress').style.width=(idx/unit.qs.length*100)+'%';
   if(idx>=unit.qs.length)return result();
@@ -519,7 +516,7 @@ function renderQ(){
     body='<input type="text" id="spell" autocomplete="off" autocapitalize="off" placeholder="英語で入力">';
   }
   const modeLabel=unit.mode==='vocab'?'単語チャレンジ':unit.mode==='standard'?'標準問題':unit.mode==='advanced'?'発展問題':unit.theme;
-  app.innerHTML='<div class="lesson-hero" style="background-image:url('+(unit.secondLap?WORLD[unit.n].rewardImg:WORLD[unit.n].bg)+')"><div class="lesson-hero-text"><span class="place-tag">✈️ '+esc(unit.secondLap?'2周目・'+WORLD[unit.n].reward:WORLD[unit.n].place)+'</span><h2>Unit '+unit.n+' '+esc(unit.title)+'</h2><p>'+esc(modeLabel)+'　'+(idx+1)+' / '+unit.qs.length+'</p></div></div>'
+  app.innerHTML='<div class="lesson-hero"><div class="lesson-hero-text"><span class="place-tag">'+esc(SOCCER_UNITS[unit.n].icon+' '+SOCCER_UNITS[unit.n].label)+'</span><h2>Unit '+unit.n+' '+esc(unit.title)+'</h2><p>'+esc(modeLabel)+'　'+(idx+1)+' / '+unit.qs.length+'</p></div></div>'
     +'<button class="back" onclick="renderMap()">← マップにもどる</button><br>'
     +'<div class="q" id="question-start">'+esc(q.q)+'</div>'+body+'<div id="fb"></div>'
     +'<button class="primary" id="check" onclick="check()">答え合わせ</button>';
@@ -554,20 +551,22 @@ function result(){
     if(state.vocabBest[unit.n]===undefined||score>state.vocabBest[unit.n])state.vocabBest[unit.n]=score;
   }else if(unit.mode==='grammar'){
     if(state.best[unit.n]===undefined||score>state.best[unit.n])state.best[unit.n]=score;
-    if(perfect&&!state.perfect[unit.n]){state.perfect[unit.n]=true;state.xp+=30} if(perfect)state.rewards[unit.n]=true
+    if(perfect&&!state.perfect[unit.n]){state.perfect[unit.n]=true;state.xp+=30}
   }
+  const newlyUnlocked=state.playersUnlocked<PLAYERS.length?PLAYERS[state.playersUnlocked]:null;
+  if(newlyUnlocked)state.playersUnlocked++;
   save();
-  if(perfect)playClear();
-  app.innerHTML='<div class="result"><div class="big">'+(perfect?'🚩🏆':score>=4?'🌰':'🌱')+'</div>'
+  app.innerHTML='<div class="result"><video id="goal-video" class="goal-video" src="goal.mp4" autoplay playsinline controls preload="auto" aria-label="ゴールシーン"></video><button id="goal-play" class="primary" style="display:none" onclick="playGoalVideo()">▶ ゴール動画を再生</button><div class="big">'+(perfect?'🚩🏆':score>=4?'🌰':'🌱')+'</div>'
     +'<h2>Unit '+unit.n+'：'+score+' / '+unit.qs.length+' 正解</h2>'
-    +(perfect?(unit.mode!=='grammar'?'<p class="hint"><strong>全問正解！すごい！</strong></p>':'<p class="hint"><strong>全問正解！マップに旗が立って、ご褒美写真が開いたよ。ボーナス +30 XP</strong></p>')
+    +(perfect?(unit.mode!=='grammar'?'<p class="hint"><strong>全問正解！すごい！</strong></p>':'<p class="hint"><strong>全問正解！マップに旗が立ったよ。ボーナス +30 XP</strong></p>')
              :'<p class="hint">間違えた問題を見直して、もう一度挑戦してみよう。</p>')
-    +((perfect&&unit.mode==='grammar')?'<img class="reward-img" src="'+(unit.secondLap?WORLD[unit.n].bg:WORLD[unit.n].rewardImg)+'" alt="'+esc(unit.secondLap?WORLD[unit.n].place:WORLD[unit.n].reward)+'"><p class="hint"><strong>🎁 '+(unit.secondLap?'2周目の写真：'+esc(WORLD[unit.n].place):'ご褒美：'+esc(WORLD[unit.n].reward))+'</strong><br>'+esc(unit.secondLap?'背景とご褒美が入れ替わった2周目クリア！':WORLD[unit.n].message)+(unit.secondLap?'':'<br>'+esc(WORLD[unit.n].detail||''))+'</p>':'')
-    +(wrong.length?'<div class="weak"><strong>見直すところ</strong><br>'+wrong.map(q=>'・'+esc(q.why)).join('<br>')+'</div>':'')
+    +(newlyUnlocked?'<h3>⚽ 新しい選手カードをゲット！</h3><div class="new-player">'+playerCardHtml(newlyUnlocked,false)+'</div>':'<p class="hint"><strong>選手図鑑はコンプリート！</strong></p>')+(wrong.length?'<div class="weak"><strong>見直すところ</strong><br>'+wrong.map(q=>'・'+esc(q.why)).join('<br>')+'</div>':'')
     +'<button class="primary" onclick="renderMap()">マップにもどる</button>'
     +'<button class="ghost" onclick="'+(unit.mode==='vocab'?'startVocab':unit.mode==='standard'?'startStandard':unit.mode==='advanced'?'startAdvanced':'startGrammar')+'('+unit.n+')">もう一度やる</button>'
     +'<button class="ghost" onclick="startUnit('+unit.n+')">Unitメニューにもどる</button></div>';
+  playGoalVideo();
 }
+function playGoalVideo(){const v=document.getElementById('goal-video');if(!v)return;const p=v.play();if(p&&p.catch)p.catch(()=>{const b=document.getElementById('goal-play');if(b)b.style.display='block'})}
 loadTextbook();
 </script>
 </body>

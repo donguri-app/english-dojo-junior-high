@@ -1,157 +1,45 @@
-# 写真の出典・ライセンス
+# 選手写真の出典・ライセンス
 
-背景とご褒美写真は、Wikimedia Commonsで公開されている自由ライセンス写真を使用しています。各写真はアプリ表示に合わせて800×500ピクセルへ縮小し、中央を切り抜いています。
+写真はWikimedia Commonsの自由ライセンス写真を使用し、サイズ変更・切り抜きをしています。
 
-## Unit 1 背景：富士山
-
-- ファイル：Lake Kawaguchiko Sakura Mount Fuji 4.JPG
-- 作者：Midori
-- ライセンス：CC BY 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG
-
-## Unit 2 背景：ナイアガラの滝
-
-- ファイル：Niagara Falls Ontario Canada aerial view.jpg
-- 作者：Salwa Farwaneh
-- ライセンス：CC0
-- 出典：https://commons.wikimedia.org/wiki/File:Niagara_Falls_Ontario_Canada_aerial_view.jpg
-
-## Unit 3 背景：キンデルダイク
-
-- ファイル：KinderdijkMolens02.jpg
-- 作者：Lucas Hirschegger
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg
-
-## Unit 4 背景：ミルフォード・サウンド
-
-- ファイル：Milford Sound in Fiordland National Park 01.jpg
-- 作者：Krzysztof Golik
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:Milford_Sound_in_Fiordland_National_Park_01.jpg
-
-## Unit 5 背景：ワイキキ
-
-- ファイル：Waikiki Beach (2024)-L1004709.jpg
-- 作者：Frank Schulenburg
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(2024)-L1004709.jpg
-
-## Unit 6 背景：ロンドン
-
-- ファイル：Palace of Westminster, London - Feb 2007.jpg
-- 作者：Diliff
-- ライセンス：CC BY-SA 2.5
-- 出典：https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg
-
-## Unit 7 背景：ストーンヘンジ
-
-- ファイル：Stonehenge sunset.jpg
-- 作者：Bkamprath
-- ライセンス：Public domain
-- 出典：https://commons.wikimedia.org/wiki/File:Stonehenge_sunset.jpg
-
-## Unit 8 背景：セレンゲティ
-
-- ファイル：Eastern Serengeti 2012 06 01 3508 (7522708840).jpg
-- 作者：Harvey Barrison from Massapequa, NY, USA
-- ライセンス：CC BY-SA 2.0
-- 出典：https://commons.wikimedia.org/wiki/File:Eastern_Serengeti_2012_06_01_3508_(7522708840).jpg
-
-## Unit 9 背景：マッターホルン
-
-- ファイル：Matterhorn Riffelsee 2005-06-11.jpg
-- 作者：Dirk Beyer
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg
-
-## Unit 10 背景：マチュピチュ
-
-- ファイル：80 - Machu Picchu - Juin 2009 - edit.jpg
-- 作者：Martin St-Amant (S23678)
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg
-
-## Unit 1 ご褒美：サハラ砂漠のラクダ
-
-- ファイル：Camel Tour on Erg Chebbi riding across the dunes.jpg
-- 作者：Johannes K Becker
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:Camel_Tour_on_Erg_Chebbi_riding_across_the_dunes.jpg
-
-## Unit 2 ご褒美：カンプ・ノウ
-
-- ファイル：2014. Camp Nou. Més que un club. Barcelona B40.jpg
-- 作者：Luis Miguel Bugallo Sánchez (Lmbuga)
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg
-
-## Unit 3 ご褒美：南極のペンギン
-
-- ファイル：Penguin in Antarctica jumping out of the water.jpg
-- 作者：Christopher Michel
-- ライセンス：CC BY 2.0
-- 出典：https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg
-
-## Unit 4 ご褒美：パンダ
-
-- ファイル：Giant panda eating bamboo Taipei Zoo.jpg
-- 作者：KQuhen
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo_Taipei_Zoo.jpg
-
-## Unit 5 ご褒美：カンガルー
-
-- ファイル：Kangaroo Island Western grey kangaroo (Macropus fuliginosus fuliginosus) male.jpg
-- 作者：Charles J. Sharp
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:Kangaroo_Island_Western_grey_kangaroo_(Macropus_fuliginosus_fuliginosus)_male.jpg
-
-## Unit 6 ご褒美：パリ
-
-- ファイル：Eiffel Tower sunset skyline (Unsplash).jpg
-- 作者：Pedro Kümmel pedrokummel
-- ライセンス：CC0
-- 出典：https://commons.wikimedia.org/wiki/File:Eiffel_Tower_sunset_skyline_(Unsplash).jpg
-
-## Unit 7 ご褒美：ピラミッド
-
-- ファイル：All Gizah Pyramids.jpg
-- 作者：Ricardo Liberato
-- ライセンス：CC BY-SA 2.0
-- 出典：https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg
-
-## Unit 8 ご褒美：タージ・マハル
-
-- ファイル：Taj Mahal Tomb at sunrise.JPG
-- 作者：MarcBW
-- ライセンス：CC BY-SA 3.0
-- 出典：https://commons.wikimedia.org/wiki/File:Taj_Mahal_Tomb_at_sunrise.JPG
-
-## Unit 9 ご褒美：サントリーニ島
-
-- ファイル：1000 Three domes of Oia in Santorini Photo by Giles Laurent.jpg
-- 作者：Giles Laurent
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg
-
-## Unit 10 ご褒美：オーロラ
-
-- ファイル：039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent.jpg
-- 作者：Giles Laurent
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:039_Northern_lights_over_M%C3%BDvatn_(Iceland)_Photo_by_Giles_Laurent.jpg
-
-## ボーナス電車：スイス・氷河特急
-
-- ファイル：RhB Ge 4-4 II 614 Glacier Express on Landwasser Viaduct.jpg
-- 作者：Kabelleger / David Gubler
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:RhB_Ge_4-4_II_614_Glacier_Express_on_Landwasser_Viaduct.jpg
-
-## ボーナス電車：ドイツ・ICE
-
-- ファイル：ICE Klasse 412 in Fulda-20250525-RM-154349.jpg
-- 作者：Reinhold Möller Ermell
-- ライセンス：CC BY-SA 4.0
-- 出典：https://commons.wikimedia.org/wiki/File:ICE_Klasse_412_in_Fulda-20250525-RM-154349.jpg
+- リオネル・メッシ（messi.jpg）: Lionel Messi NE Revolution Inter Miami 7.9.25-178 (cropped 2).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Lionel_Messi_NE_Revolution_Inter_Miami_7.9.25-178_(cropped_2).jpg
+- クリスティアーノ・ロナウド（cristiano-ronaldo.jpg）: Cristiano Ronaldo 2275 (cropped).jpg / YantsImages / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2275_(cropped).jpg
+- キリアン・エムバペ（mbappe.jpg）: Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg
+- アーリング・ハーランド（haaland.jpg）: Erling Haaland June 2025.jpg / MichaelEmilio / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Erling_Haaland_June_2025.jpg
+- アンドレス・イニエスタ（iniesta.jpg）: Andrés Iniesta Euro 2012 vs France 01.jpg / Дмитрий Неймырок / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Euro_2012_vs_France_01.jpg
+- ネイマール（neymar.jpg）: Neymar PSG.jpg / Antoine Dellenbach / CC BY-SA 2.0 / https://commons.wikimedia.org/wiki/File:Neymar_PSG.jpg
+- ラミン・ヤマル（yamal.jpg）: Lamine Yamal France v Spain 7.24.26-142.jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-142.jpg
+- ヴィニシウス・ジュニオール（vinicius.jpg）: Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg
+- ハリー・ケイン（kane.jpg）: Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg
+- モハメド・サラー（salah.jpg）: Mohamed Salah Argentina v Egypt 7 July 2026-163 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg
+- ウスマン・デンベレ（dembele.jpg）: Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Senegal_16_June_2026-341_(cropped).jpg
+- ロベルト・レヴァンドフスキ（lewandowski.jpg）: Robert Lewandowski 2018 (cropped).jpg / Екатерина Лаут / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_2018_(cropped).jpg
+- アントワーヌ・グリーズマン（griezmann.jpg）: Antoine Griezmann (51100409504) (cropped).jpg / Biser  Todorov (User:Biso) from Sofia, Bulgaria / CC BY-SA 2.0 / https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_(51100409504)_(cropped).jpg
+- ソン・フンミン（son.jpg）: Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg
+- ブカヨ・サカ（saka.jpg）: Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg
+- ラフィーニャ（raphinha.jpg）: Raphinha Brazil V Morocco 13 June 2026-133 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg
+- フリアン・アルバレス（alvarez.jpg）: Julian Alvarez Argentina v Spain 19 July 2026-052 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Spain_19_July_2026-052_(cropped).jpg
+- ロドリゴ（rodrygo.jpg）: Rodrygo 2023 (cropped).jpg / Junta de Andalucía / CC BY-SA 2.0 / https://commons.wikimedia.org/wiki/File:Rodrygo_2023_(cropped).jpg
+- ラウタロ・マルティネス（lautaro-martinez.jpg）: Lautaro Martinez Argentina v Spain 19 July 2026-049 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_(cropped).jpg
+- ロナウド（元ブラジル代表）（ronaldo-nazario.jpg）: Ronaldo 2002 cropped.jpg / Milly barzellai / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Ronaldo_2002_cropped.jpg
+- ズラタン・イブラヒモヴィッチ（zlatan-ibrahimovic.jpg）: Ibrahimovic vs Atlante.JPG / Wael.Mogherbi (talk) / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Ibrahimovic_vs_Atlante.JPG
+- ルイス・スアレス（luis-suarez.jpg）: SuarezLondon 2012 (cropped).JPG / Brian Minkoff-London Pixels / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:SuarezLondon_2012_(cropped).JPG
+- カリム・ベンゼマ（karim-benzema.jpg）: Karim Benzema wearing Real Madrid home kit 2021-2022.jpg / Real Madrid / CC BY 3.0 / https://commons.wikimedia.org/wiki/File:Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg
+- ガレス・ベイル（gareth-bale.jpg）: Gareth Bale 2015 (1).jpg / Дмитрий Журавель / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Gareth_Bale_2015_(1).jpg
+- ティエリ・アンリ（thierry-henry.jpg）: Thierry Henry applauding 2012.jpg / wonker / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Thierry_Henry_applauding_2012.jpg
+- ウェイン・ルーニー（wayne-rooney.jpg）: Wayne Rooney 2.jpg / Austin Osuide / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Wayne_Rooney_2.jpg
+- 三笘薫（kaoru-mitoma.jpg）: Kaoru Mitoma (2022).jpg / jamesboyes / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_(2022).jpg
+- 久保建英（takefusa-kubo.jpg）: Takefusa Kubo (cropped).jpg / Ali Mohammed Mahdi / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Takefusa_Kubo_(cropped).jpg
+- 冨安健洋（takehiro-tomiyasu.jpg）: RC Lens - Arsenal FC (03-10-2023) 28.jpg / Supporterhéninois / CC0 / https://commons.wikimedia.org/wiki/File:RC_Lens_-_Arsenal_FC_(03-10-2023)_28.jpg
+- ジュード・ベリンガム（bellingham.jpg）: Jude Bellingham England v Ghana 23 June 2026-061 (second cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(second_cropped).jpg
+- コール・パーマー（cole-palmer.jpg）: Cole Palmer (Chelsea) vs Leicester City, 9th March 2025 (cropped).jpg / Crusadaer / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Cole_Palmer_(Chelsea)_vs_Leicester_City,_9th_March_2025_(cropped).jpg
+- ペドリ（pedri.jpg）: Pedri Argentina v Spain 19 July 2026-197 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-197_(cropped).jpg
+- ロドリ（rodri.jpg）: Rodri Argentina v Spain 19 July 2026-163 (cropped).jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-163_(cropped).jpg
+- ケヴィン・デ・ブライネ（de-bruyne.jpg）: Kevin De Bruyne USMNT v Belgium Mar 28 2026-29.jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-29.jpg
+- ロナウジーニョ（ronaldinho.jpg）: Ronaldinho Kazan.jpg / Кирилл Венедиктов / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Ronaldinho_Kazan.jpg
+- ジネディーヌ・ジダン（zidane.jpg）: Football against poverty 2014 - Zidane (4).jpg / Christophe95 / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Zidane_(4).jpg
+- ルカ・モドリッチ（modric.jpg）: Открытая тренировка сборной Хорватии перед матчем с Украиной. 8 октября 2017 года — 801944.jpg / Olga Shcherbytska / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D0%B8_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC_%D1%81_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%BE%D0%B9._8_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_801944.jpg
+- トニ・クロース（kroos.jpg）: Toni Kroos, Germany national football team (01).jpg / Steindy (talk) 19:29, 27 June 2011 (UTC) / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Toni_Kroos,_Germany_national_football_team_(01).jpg
+- セルヒオ・ラモス（ramos.jpg）: Sergio Ramos entrenando (cropped)1.jpg / Ruben Ortega / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Sergio_Ramos_entrenando_(cropped)1.jpg
+- マヌエル・ノイアー（neuer.jpg）: Manuel Neuer Ecuador v Germany 25 June 2026-148.jpg / Bryan Berlin / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg
+- 大迫勇也（osako.jpg）: Yuya Osako 2018.jpg / Светлана Бекетова / CC BY-SA 3.0 / https://commons.wikimedia.org/wiki/File:Yuya_Osako_2018.jpg
